@@ -29,4 +29,7 @@ One difference between a package and front end code or a cli is that you need a 
     1.  run `tsc $TEST/index.ts` to confirm that it's working
 
 ## Publishing
-When you're ready, publish: `cd $CODE && npm publish`.
+1. create the GitHub repo `<yourUserName>/$PACKAGE`
+1. modify your `README.md` file to explain usage
+1. commit to git, push a branch, merge to main (whatever process you prefer with CI etc.)
+1. checkout main branch, pull and then publish: `cd $CODE && git checkout main && git pull && npm publish`
